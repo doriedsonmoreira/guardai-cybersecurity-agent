@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-label="Evidencia 3: Comparativo Chat Generico vs DIO Agent Especializado">
+  <rect width="920" height="360" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="36" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">Comparativo: Mesma Pergunta em Chat Generico vs. DIO Agent Especializado</text>
+
+  <rect x="24" y="58" width="424" height="278" rx="10" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+  <text x="44" y="86" fill="#ff7b72" font-family="monospace" font-size="14" font-weight="bold">Chat de IA Generico (Sem Skill)</text>
+  <text x="44" y="114" fill="#8b949e" font-family="monospace" font-size="12">• Responde imediatamente sem contexto</text>
+  <text x="44" y="138" fill="#e6edf3" font-family="monospace" font-size="12">• Despeja lista pronta de comandos:</text>
+  <text x="58" y="160" fill="#ff7b72" font-family="monospace" font-size="11">sudo ufw enable</text>
+  <text x="58" y="178" fill="#ff7b72" font-family="monospace" font-size="11">sudo nano /etc/ssh/sshd_config</text>
+  <text x="58" y="196" fill="#ff7b72" font-family="monospace" font-size="11">sudo apt install fail2ban -y ...</text>
+  <text x="44" y="226" fill="#8b949e" font-family="monospace" font-size="12">• Nao avalia Triade CID nem severidade</text>
+  <text x="44" y="250" fill="#8b949e" font-family="monospace" font-size="12">• Risco real de bloquear o acesso SSH</text>
+  <text x="44" y="274" fill="#8b949e" font-family="monospace" font-size="12">• Estudante apenas copia e cola comandos</text>
+
+  <rect x="472" y="58" width="424" height="278" rx="10" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
+  <text x="492" y="86" fill="#7ee787" font-family="monospace" font-size="14" font-weight="bold">DIO Agent + GuardAI (Com Skills)</text>
+  <text x="492" y="114" fill="#e6edf3" font-family="monospace" font-size="12">• Pergunta o contexto antes de agir</text>
+  <text x="492" y="138" fill="#e6edf3" font-family="monospace" font-size="12">• Confirma escopo etico de laboratorio</text>
+  <text x="492" y="162" fill="#79c0ff" font-family="monospace" font-size="12">• Analisa Confidencialidade, Integridade</text>
+  <text x="492" y="182" fill="#79c0ff" font-family="monospace" font-size="12">  e Disponibilidade (Triade CID)</text>
+  <text x="492" y="208" fill="#ffa657" font-family="monospace" font-size="12">• Padroniza: Probabilidade x Impacto</text>
+  <text x="492" y="228" fill="#ffa657" font-family="monospace" font-size="12">  + MITRE ATT&amp;CK / OWASP / CWE</text>
+  <text x="492" y="254" fill="#7ee787" font-family="monospace" font-size="12">• Orienta mitigacao e revalida correcao</text>
+  <text x="492" y="278" fill="#7ee787" font-family="monospace" font-size="12">• Forma raciocinio de profissional!</text>
+</svg>
